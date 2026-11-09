@@ -4509,7 +4509,7 @@
   "durability": "",
   "weaponType": "Off-Hand Armament",
   "weaponDamage": "20",
-  "weaponDamageType": "Fire",
+  "weaponDamageType": "Plasma",
   "hunger": "",
   "thirst": "",
   "sanity": "",
@@ -6188,6 +6188,32 @@
   "icon": ""
  },
  {
+  "name": "Tie Bandana",
+  "slug": "Tie_Bandana",
+  "description": "Aggressively repurposed corporate neckwear.",
+  "flavor": "Headdress for the discerning, semi-feral scientist in all of us",
+  "category": "",
+  "weight": "0.5",
+  "stack": "1",
+  "tier": "1",
+  "durability": "10",
+  "weaponType": "",
+  "weaponDamage": "",
+  "weaponDamageType": "",
+  "hunger": "",
+  "thirst": "",
+  "sanity": "",
+  "cookingStage": "",
+  "gearSlot": "Head Armor",
+  "gearArmor": "",
+  "gearHeatResist": "",
+  "gearRadResist": "",
+  "setBonusHalf": "",
+  "setBonusFull": "",
+  "summary": "Tie Bandana is a gear item in Abiotic Factor.",
+  "icon": ""
+ },
+ {
   "name": "Triarii Armwraps",
   "slug": "Triarii_Armwraps",
   "description": "Strengthened Order arm defenses, not quite general issue.",
@@ -6367,7 +6393,7 @@
   "setBonusHalf": "",
   "setBonusFull": "",
   "summary": "Well-worn Security Vest is a gear item in Abiotic Factor.",
-  "icon": ""
+  "icon": "/icons/Well_worn_Security_Vest.png"
  },
  {
   "name": "Witch Hat",

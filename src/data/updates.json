@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-11-09",
+    "text": "New Tie Bandana armor and Thespian enemy plus updated creature resistances and weaknesses",
+    "href": "/items/"
+  },
+  {
     "date": "2026-10-26",
     "text": "Wiki sync: Kitchen Stove, Single Penumbra Maki, Magma Skink and IS-0139 descriptions refreshed",
     "href": "/items/"
@@ -33,10 +38,5 @@
     "date": "2026-09-06",
     "text": "Item icons added across the database",
     "href": "/weapons/"
-  },
-  {
-    "date": "2026-09-06",
-    "text": "Enemy HP and damage rankings refreshed",
-    "href": "/rankings/"
   }
 ]
