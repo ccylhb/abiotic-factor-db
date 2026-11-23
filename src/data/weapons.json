@@ -2767,7 +2767,7 @@
   "durability": "50",
   "weaponType": "Overworld Ranged",
   "weaponDamage": "18",
-  "weaponDamageType": "Cold",
+  "weaponDamageType": "Shotgun Pellet",
   "hunger": "",
   "thirst": "",
   "sanity": "",
