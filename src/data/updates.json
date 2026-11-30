@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-11-30",
+    "text": "Exor Cha health nerfed (torso 600 to 500, head 700 to 600)",
+    "href": "/enemies/"
+  },
+  {
     "date": "2026-11-23",
     "text": "Snowfall Shotgun damage type corrected; Atypical Butter recipe data cleaned",
     "href": "/weapons/"
@@ -33,10 +38,5 @@
     "date": "2026-09-21",
     "text": "Wiki sync: Captain, Grunt and Leyak creature summaries plus several food descriptions updated",
     "href": "/enemies/"
-  },
-  {
-    "date": "2026-09-14",
-    "text": "Wiki sync: Pet Rock trinket renamed to Pet Rock; minor wiki cleanups",
-    "href": "/armor/"
   }
 ]
