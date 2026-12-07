@@ -1466,7 +1466,7 @@
   "codename": "IS-0121",
   "origin": "Anteverse 42",
   "healthHead": "2000",
-  "healthTorso": "300",
+  "healthTorso": "550",
   "meleeDamage": "100",
   "meleeType": "Large Enemy",
   "specialName": "Smash",
