@@ -2600,6 +2600,32 @@
   "icon": ""
  },
  {
+  "name": "Chocolate Bar",
+  "slug": "Chocolate_Bar",
+  "description": "A festive chocolate treat. Can be relished as-is or used in baking.",
+  "flavor": "Conspicuously lacking in any sort of nutritional information or recognizable branding.",
+  "category": "Food and Cooking",
+  "weight": "1",
+  "stack": "4",
+  "tier": "",
+  "durability": "",
+  "weaponType": "",
+  "weaponDamage": "",
+  "weaponDamageType": "",
+  "hunger": "12",
+  "thirst": "1",
+  "sanity": "",
+  "cookingStage": "Vending",
+  "gearSlot": "",
+  "gearArmor": "",
+  "gearHeatResist": "",
+  "gearRadResist": "",
+  "setBonusHalf": "",
+  "setBonusFull": "",
+  "summary": "Chocolate Bar is a food item in Abiotic Factor.",
+  "icon": ""
+ },
+ {
   "name": "Cold Apple Cider",
   "slug": "Cold_Apple_Cider",
   "description": "A comforting spiced apple drink, no longer warm.",
@@ -4784,6 +4810,32 @@
   "icon": ""
  },
  {
+  "name": "Holiday Spice",
+  "slug": "Holiday_Spice",
+  "description": "An unconventional spice blend for making festive foodstuffs.",
+  "flavor": "",
+  "category": "Food and Cooking",
+  "weight": "0.2",
+  "stack": "32",
+  "tier": "",
+  "durability": "",
+  "weaponType": "",
+  "weaponDamage": "",
+  "weaponDamageType": "",
+  "hunger": "",
+  "thirst": "",
+  "sanity": "",
+  "cookingStage": "",
+  "gearSlot": "",
+  "gearArmor": "",
+  "gearHeatResist": "",
+  "gearRadResist": "",
+  "setBonusHalf": "",
+  "setBonusFull": "",
+  "summary": "Holiday Spice is an item in Abiotic Factor.",
+  "icon": ""
+ },
+ {
   "name": "Homey Pasta",
   "slug": "Homey_Pasta",
   "description": "Otherworldly noodles, demi-delicious.",
@@ -5590,6 +5642,32 @@
   "icon": ""
  },
  {
+  "name": "Pain au Chocolat",
+  "slug": "Pain_au_Chocolat",
+  "description": "Chocolate wrapped in delicate and flakey pastry dough.",
+  "flavor": "A touch of refinement in extremely unrefined circumstances.",
+  "category": "Food and Cooking",
+  "weight": "0.25",
+  "stack": "6",
+  "tier": "",
+  "durability": "",
+  "weaponType": "",
+  "weaponDamage": "",
+  "weaponDamageType": "",
+  "hunger": "30",
+  "thirst": "2",
+  "sanity": "",
+  "cookingStage": "Cooked",
+  "gearSlot": "",
+  "gearArmor": "",
+  "gearHeatResist": "",
+  "gearRadResist": "",
+  "setBonusHalf": "",
+  "setBonusFull": "",
+  "summary": "Pain au Chocolat is a food item in Abiotic Factor.",
+  "icon": ""
+ },
+ {
   "name": "Peccary Goulash",
   "slug": "Peccary_Goulash",
   "description": "A prepared pot of Peccary Goulash.",
@@ -5769,6 +5847,58 @@
   "setBonusHalf": "",
   "setBonusFull": "",
   "summary": "Penumbra Nigiri Platter is a deployable food item in Abiotic Factor.",
+  "icon": ""
+ },
+ {
+  "name": "Peppermint Fudge",
+  "slug": "Peppermint_Fudge",
+  "description": "A nugget of high-calorie nourishment.",
+  "flavor": "",
+  "category": "Food and Cooking",
+  "weight": "0.25",
+  "stack": "6",
+  "tier": "",
+  "durability": "",
+  "weaponType": "",
+  "weaponDamage": "",
+  "weaponDamageType": "",
+  "hunger": "38",
+  "thirst": "2",
+  "sanity": "",
+  "cookingStage": "Cooked",
+  "gearSlot": "",
+  "gearArmor": "",
+  "gearHeatResist": "",
+  "gearRadResist": "",
+  "setBonusHalf": "",
+  "setBonusFull": "",
+  "summary": "Peppermint Fudge is a food item in Abiotic Factor.",
+  "icon": ""
+ },
+ {
+  "name": "Peppermint Fudge Plate",
+  "slug": "Peppermint_Fudge_Plate",
+  "description": "A decadently rich dessert with portions to share.",
+  "flavor": "",
+  "category": "Food and Cooking",
+  "weight": "1.5",
+  "stack": "1",
+  "tier": "",
+  "durability": "",
+  "weaponType": "",
+  "weaponDamage": "",
+  "weaponDamageType": "",
+  "hunger": "",
+  "thirst": "",
+  "sanity": "",
+  "cookingStage": "Cooked",
+  "gearSlot": "",
+  "gearArmor": "",
+  "gearHeatResist": "",
+  "gearRadResist": "",
+  "setBonusHalf": "",
+  "setBonusFull": "",
+  "summary": "Peppermint Fudge Plate is a food item in Abiotic Factor.",
   "icon": ""
  },
  {
@@ -5977,6 +6107,32 @@
   "setBonusHalf": "",
   "setBonusFull": "",
   "summary": "Portal Fish Stew is an item in Abiotic Factor, it can be placed down and 4 portions can be taken.",
+  "icon": ""
+ },
+ {
+  "name": "Pot of Peppermint Fudge",
+  "slug": "Pot_of_Peppermint_Fudge",
+  "description": "A pot of decadent fudge, ready to plate and serve.",
+  "flavor": "",
+  "category": "Food and Cooking",
+  "weight": "1",
+  "stack": "1",
+  "tier": "",
+  "durability": "",
+  "weaponType": "",
+  "weaponDamage": "",
+  "weaponDamageType": "",
+  "hunger": "",
+  "thirst": "",
+  "sanity": "",
+  "cookingStage": "Cooked",
+  "gearSlot": "",
+  "gearArmor": "",
+  "gearHeatResist": "",
+  "gearRadResist": "",
+  "setBonusHalf": "",
+  "setBonusFull": "",
+  "summary": "Pot of Peppermint Fudge is a deployable object in Abiotic Factor. After placing, a Peppermint Fudge Plate can be taken out of it.",
   "icon": ""
  },
  {
@@ -6809,7 +6965,7 @@
   "setBonusHalf": "",
   "setBonusFull": "",
   "summary": "Raw Exor Heart is a food item in Abiotic Factor.",
-  "icon": ""
+  "icon": "/icons/Raw_Exor_Heart.png"
  },
  {
   "name": "Raw Fr-eyed Rice",
@@ -8213,32 +8369,6 @@
   "setBonusHalf": "",
   "setBonusFull": "",
   "summary": "Shadowberry Milkshake is a food item in Abiotic Factor.",
-  "icon": ""
- },
- {
-  "name": "Shrimp",
-  "slug": "Shrimp",
-  "description": "A small, edible stalk-eyed crustacean.",
-  "flavor": "Favored by a truly cosmic range of seafood aficionados.",
-  "category": "Food and Cooking",
-  "weight": "0.2",
-  "stack": "9",
-  "tier": "",
-  "durability": "",
-  "weaponType": "",
-  "weaponDamage": "",
-  "weaponDamageType": "",
-  "hunger": "8",
-  "thirst": "",
-  "sanity": "",
-  "cookingStage": "Cooked",
-  "gearSlot": "",
-  "gearArmor": "",
-  "gearHeatResist": "",
-  "gearRadResist": "",
-  "setBonusHalf": "",
-  "setBonusFull": "",
-  "summary": "A small, edible stalk-eyed crustacean.",
   "icon": ""
  },
  {
@@ -9695,7 +9825,7 @@
   "setBonusHalf": "",
   "setBonusFull": "",
   "summary": "Uncooked Glue is an item in Abiotic Factor.",
-  "icon": ""
+  "icon": "/icons/Uncooked_Glue.png"
  },
  {
   "name": "Uncooked Gooey Mushroom Soup",
@@ -9747,7 +9877,7 @@
   "setBonusHalf": "",
   "setBonusFull": "",
   "summary": "Uncooked Greyeb Chowder is an item in Abiotic Factor.",
-  "icon": ""
+  "icon": "/icons/Uncooked_Greyeb_Chowder.png"
  },
  {
   "name": "Uncooked Harmonious Rice",
@@ -9799,7 +9929,7 @@
   "setBonusHalf": "",
   "setBonusFull": "",
   "summary": "Uncooked Hearty Stew is an item in Abiotic Factor.",
-  "icon": ""
+  "icon": "/icons/Uncooked_Hearty_Stew.png"
  },
  {
   "name": "Uncooked Homey Pasta",
@@ -9877,7 +10007,7 @@
   "setBonusHalf": "",
   "setBonusFull": "",
   "summary": "Uncooked Killer Soup is an item in Abiotic Factor.",
-  "icon": ""
+  "icon": "/icons/Uncooked_Killer_Soup.png"
  },
  {
   "name": "Uncooked Lunar Bisque",
@@ -9981,7 +10111,7 @@
   "setBonusHalf": "",
   "setBonusFull": "",
   "summary": "Uncooked Meaty Stew is an item in Abiotic Factor.",
-  "icon": ""
+  "icon": "/icons/Uncooked_Meaty_Stew.png"
  },
  {
   "name": "Uncooked Peccary Goulash",
@@ -10062,6 +10192,32 @@
   "icon": ""
  },
  {
+  "name": "Uncooked Peppermint Fudge",
+  "slug": "Uncooked_Peppermint_Fudge",
+  "description": "A decadent chocolate mixture awaiting gentle cooking.",
+  "flavor": "",
+  "category": "Food and Cooking",
+  "weight": "1",
+  "stack": "1",
+  "tier": "",
+  "durability": "",
+  "weaponType": "",
+  "weaponDamage": "",
+  "weaponDamageType": "",
+  "hunger": "",
+  "thirst": "",
+  "sanity": "",
+  "cookingStage": "Raw",
+  "gearSlot": "",
+  "gearArmor": "",
+  "gearHeatResist": "",
+  "gearRadResist": "",
+  "setBonusHalf": "",
+  "setBonusFull": "",
+  "summary": "Uncooked Peppermint Fudge is an item in Abiotic Factor.",
+  "icon": ""
+ },
+ {
   "name": "Uncooked Pest Goulash",
   "slug": "Uncooked_Pest_Goulash",
   "description": "A stew of pest awaiting only the oven's heat.",
@@ -10085,7 +10241,7 @@
   "setBonusHalf": "",
   "setBonusFull": "",
   "summary": "Uncooked Pest Goulash is an item in Abiotic Factor.",
-  "icon": ""
+  "icon": "/icons/Uncooked_Pest_Goulash.png"
  },
  {
   "name": "Uncooked Poop Soup",
@@ -10111,7 +10267,7 @@
   "setBonusHalf": "",
   "setBonusFull": "",
   "summary": "Uncooked Poop Soup is an item in Abiotic Factor, it can be cooked into Poop Soup, which is one of a few ineffective soups.",
-  "icon": ""
+  "icon": "/icons/Uncooked_Poop_Soup.png"
  },
  {
   "name": "Uncooked Portal Fish Stew",
@@ -10345,7 +10501,7 @@
   "setBonusHalf": "",
   "setBonusFull": "",
   "summary": "Uncooked Simple Tomato Soup is an item in Abiotic Factor.",
-  "icon": ""
+  "icon": "/icons/Uncooked_Simple_Tomato_Soup.png"
  },
  {
   "name": "Uncooked Solder",
@@ -10371,7 +10527,7 @@
   "setBonusHalf": "",
   "setBonusFull": "",
   "summary": "Uncooked Solder is an item in Abiotic Factor.",
-  "icon": ""
+  "icon": "/icons/Uncooked_Solder.png"
  },
  {
   "name": "Uncooked Spicy Royal Bisque",
@@ -10501,7 +10657,7 @@
   "setBonusHalf": "",
   "setBonusFull": "",
   "summary": "Uncooked Sustenance Soup is an item in Abiotic Factor.",
-  "icon": ""
+  "icon": "/icons/Uncooked_Sustenance_Soup.png"
  },
  {
   "name": "Uncooked Sweet Porridge",
@@ -10553,7 +10709,7 @@
   "setBonusHalf": "",
   "setBonusFull": "",
   "summary": "Uncooked Toxic Soup is an item in Abiotic Factor.",
-  "icon": ""
+  "icon": "/icons/Uncooked_Toxic_Soup.png"
  },
  {
   "name": "Uncooked Unknown Soup",
@@ -10579,7 +10735,7 @@
   "setBonusHalf": "",
   "setBonusFull": "",
   "summary": "Uncooked Unknown Soup is an item in Abiotic Factor.",
-  "icon": ""
+  "icon": "/icons/Uncooked_Unknown_Soup.png"
  },
  {
   "name": "Uncooked Veggie Stew",
@@ -10605,7 +10761,7 @@
   "setBonusHalf": "",
   "setBonusFull": "",
   "summary": "Uncooked Veggie Stew is an item in Abiotic Factor.",
-  "icon": ""
+  "icon": "/icons/Uncooked_Veggie_Stew.png"
  },
  {
   "name": "Uncooked Witching Hour Brew",
@@ -10709,7 +10865,7 @@
   "setBonusHalf": "",
   "setBonusFull": "",
   "summary": "Veggie Stew is an item in Abiotic Factor, it can be placed down and 4 portions can be taken.",
-  "icon": ""
+  "icon": "/icons/Veggie_Stew.png"
  },
  {
   "name": "Vial of Milk",
@@ -10787,7 +10943,7 @@
   "setBonusHalf": "",
   "setBonusFull": "",
   "summary": "A grape-flavored soda.",
-  "icon": ""
+  "icon": "/icons/Vit.png"
  },
  {
   "name": "Warming Drawer",

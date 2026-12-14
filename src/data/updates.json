@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-14",
+    "text": "Added Chocolate Bar, Holiday Spice and the Peppermint Fudge food line; Shrimp moved out of Food and Cooking",
+    "href": "/food/"
+  },
+  {
     "date": "2026-12-07",
     "text": "Mountaineer Chestplate weight reduced 25 to 20; Tarasque torso health raised 300 to 550; several item stack sizes corrected",
     "href": "/enemies/"
@@ -33,10 +38,5 @@
     "date": "2026-10-12",
     "text": "Abiotic Factor: updated enemy & food data with new items (Hardlight Saber, Diving Suit, Royal Pepper).",
     "href": "https://factordb.lootseer.com/"
-  },
-  {
-    "date": "2026-10-05",
-    "text": "Wiki-wide content refresh: cleaner item summaries across food, armor, weapons and creatures",
-    "href": "/"
   }
 ]
